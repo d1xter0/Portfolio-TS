@@ -50,7 +50,9 @@
     "mobile_title": "Mobile Art",
     "mobile_description": "Application web full-stack pour une ferronnerie, permettant de gérer et calculer les commandes, les achats, les dépenses, les frais véhicule, le stock et les analytiques — avec un tableau de bord admin sécurisé et une interface responsive.",
     "cnl_title": "Toffia - CNL Caramel",
-    "cnl_description": "Une expérience web moderne et immersive conçue pour une marque de confiserie de luxe. Développée avec Next.js et Tailwind CSS, mettant en valeur des affichages de produits interactifs aux effets 3D et des animations UI complexes."
+    "cnl_description": "Une expérience web moderne et immersive conçue pour une marque de confiserie de luxe. Développée avec Next.js et Tailwind CSS, mettant en valeur des affichages de produits interactifs aux effets 3D et des animations UI complexes.",
+    "decobees_title": "Deco Bee's",
+    "decobees_description": "Une plateforme e-commerce haut de gamme dédiée à l'éclairage architectural et à la décoration d'intérieur, intégrant des animations GSAP fluides, un processus de commande express sans compte et un tableau de bord d'administration sécurisé sous NestJS/Supabase."
   },
   "career": {
     "title": "Parcours professionnel & académique",

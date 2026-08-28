@@ -306,7 +306,7 @@ function App() {
                   pic: "/mobile-art.png",
                   title: t("projects.mobile_title"),
                   description: t("projects.mobile_description"),
-                  techs: ["React", "Next.js", "TypeScript", "Nest.js", "Supabase", "TypeORM", "TailwindCSS"],
+                  techs: ["React", "Next.js", "TypeScript", "Nest.js", "Supabase", "TypeORM", "TailwindCSS", "Render"],
                   links: "",
                 },
                 {
@@ -315,6 +315,20 @@ function App() {
                   description: t("projects.cnl_description"),
                   techs: ["React", "Next.js", "TypeScript", "TailwindCSS", "GSAP"],
                   links: "https://cnl-toffia.vercel.app",
+                },
+                {
+                  pic: "/cnl-toffia.png",
+                  title: t("projects.cnl_title"),
+                  description: t("projects.cnl_description"),
+                  techs: ["React", "Next.js", "TypeScript", "TailwindCSS", "GSAP"],
+                  links: "https://cnl-toffia.vercel.app",
+                },
+                {
+                  pic: "/decobees.png",
+                  title: t("projects.decobees_title"),
+                  description: t("projects.decobees_description"),
+                  techs: ["React", "Next.js", "TypeScript", "TailwindCSS", "GSAP", "Nest.js", "Supabase", "Render"],
+                  links: "https://decobees.vercel.app",
                 },
               ];
               return (
