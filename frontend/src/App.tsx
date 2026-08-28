@@ -317,13 +317,6 @@ function App() {
                   links: "https://cnl-toffia.vercel.app",
                 },
                 {
-                  pic: "/cnl-toffia.png",
-                  title: t("projects.cnl_title"),
-                  description: t("projects.cnl_description"),
-                  techs: ["React", "Next.js", "TypeScript", "TailwindCSS", "GSAP"],
-                  links: "https://cnl-toffia.vercel.app",
-                },
-                {
                   pic: "/decobees.png",
                   title: t("projects.decobees_title"),
                   description: t("projects.decobees_description"),
