@@ -300,7 +300,7 @@ function App() {
                   title: t("projects.lamsa_title"),
                   description: t("projects.lamsa_description"),
                   techs: ["React", "Next.js", "TypeScript", "TailwindCSS", "Framer Motion"],
-                  links: "https://lamsa-communication.vercel.app",
+                  links: "https://lamsadz.vercel.app",
                 },
                 {
                   pic: "/mobile-art.png",
